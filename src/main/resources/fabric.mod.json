@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "grimclient",
+  "version": "1.0.0",
+  "name": "Grim Client",
+  "description": "Grim Client 1.0 for Minecraft 1.21.4",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.borsuk.grim.GrimClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
